@@ -39,3 +39,4 @@
 @media (max-width:860px){.probs,.vrha,.eng{grid-template-columns:1fr}.bio{grid-template-columns:1fr;justify-items:start}.bio .ph{width:140px;height:140px}}
 .alt .vrha>div,.alt .bio{background:var(--white)}
 section:not(.alt) .eng>div{background:var(--light)}
+.probs>div:nth-child(7){grid-column:1/-1;border-top-color:var(--dark)}
