@@ -2,11 +2,17 @@
 .draft-bar{background:#FEF3C7;color:#92400E;font-size:14px;text-align:center;padding:6px 12px;font-weight:700}
 .draft-bar a{color:#92400E}
 .hero.short .hero-top .wrap{padding-top:72px;padding-bottom:72px}
-.probs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}
-.probs>div{background:var(--white);border-radius:var(--r);padding:22px 24px;border-left:5px solid var(--orange)}
+.probs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.probs>div{display:flex;flex-direction:column;background:var(--white);border-radius:var(--r);padding:22px 24px;border-top:5px solid var(--orange)}
 .probs b{display:block;font-size:20px;line-height:1.3}
-.probs span{display:block;margin-top:8px;color:var(--grey);font-size:16px}
-.probs span::before{content:"→ ";color:var(--deep);font-weight:700}
+.probs p{font-size:16px;margin-top:12px}
+.probs em{display:block;font-style:normal;font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;margin-bottom:2px}
+.probs .cost{color:var(--grey)}
+.probs .cost em{color:var(--grey)}
+.probs .gain em{color:var(--deep)}
+.probs .gain{flex:1}
+.probs .go{margin-top:16px;font-size:15px;font-weight:700;color:var(--deep);text-decoration:none}
+.probs .go:hover{text-decoration:underline}
 .lv .out{font-size:16px;font-weight:700;color:var(--dark);margin-top:10px}
 .vrha{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
 .vrha>div{background:var(--light);border-radius:var(--r);padding:22px}
@@ -29,4 +35,7 @@
 .short-page ul.sq{margin-top:10px}
 .more{display:inline-block;margin-top:26px;font-weight:700;color:var(--deep)}
 .more.soon{color:var(--grey);font-weight:400;font-style:italic}
+@media (max-width:1000px){.probs{grid-template-columns:1fr 1fr}}
 @media (max-width:860px){.probs,.vrha,.eng{grid-template-columns:1fr}.bio{grid-template-columns:1fr;justify-items:start}.bio .ph{width:140px;height:140px}}
+.alt .vrha>div,.alt .bio{background:var(--white)}
+section:not(.alt) .eng>div{background:var(--light)}
