@@ -156,7 +156,7 @@ nav{align-items:center}
   nav{font-size:15px}
 }
 /* page parcours */
-.path{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;counter-reset:lv}
+.path{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;counter-reset:lv}
 .lv{position:relative;display:flex;flex-direction:column;background:var(--white);border-radius:var(--r);padding:26px 22px;text-decoration:none;color:var(--dark);border-top:5px solid var(--orange);transition:transform .15s,box-shadow .15s}
 a.lv:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,41,55,.12)}
 .lv::before{counter-increment:lv;content:counter(lv);font-size:40px;font-weight:700;line-height:1;color:var(--orange);margin-bottom:10px}
