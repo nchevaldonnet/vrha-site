@@ -1,0 +1,32 @@
+/* Styles propres au brouillon : n'affectent pas le site officiel */
+.draft-bar{background:#FEF3C7;color:#92400E;font-size:14px;text-align:center;padding:6px 12px;font-weight:700}
+.draft-bar a{color:#92400E}
+.hero.short .hero-top .wrap{padding-top:72px;padding-bottom:72px}
+.probs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}
+.probs>div{background:var(--white);border-radius:var(--r);padding:22px 24px;border-left:5px solid var(--orange)}
+.probs b{display:block;font-size:20px;line-height:1.3}
+.probs span{display:block;margin-top:8px;color:var(--grey);font-size:16px}
+.probs span::before{content:"→ ";color:var(--deep);font-weight:700}
+.lv .out{font-size:16px;font-weight:700;color:var(--dark);margin-top:10px}
+.vrha{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.vrha>div{background:var(--light);border-radius:var(--r);padding:22px}
+.vrha .l{font-size:44px;font-weight:700;line-height:1;color:var(--orange)}
+.vrha h3{margin-top:6px}
+.vrha p{font-size:16px;color:var(--grey);margin-top:6px}
+.bio{display:grid;grid-template-columns:180px 1fr;gap:32px;align-items:center;margin-top:44px;background:var(--light);border-radius:var(--r);padding:28px}
+.bio .ph{width:180px;height:180px;border-radius:50%;background:#D1D5DB;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:700;color:var(--white);overflow:hidden}
+.bio .ph img{width:100%;height:100%;object-fit:cover}
+.bio h3{font-size:24px}
+.bio .role{color:var(--deep);font-weight:700;margin-top:2px}
+.bio p{margin-top:10px}
+.eng{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.eng>div{background:var(--white);border-radius:var(--r);padding:22px;border-top:5px solid var(--dark)}
+.eng .dur{color:var(--deep);font-weight:700;font-size:16px;margin-top:4px}
+.eng p{font-size:16px;color:var(--grey);margin-top:8px}
+.eng .mode{display:inline-block;margin-top:12px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;font-weight:700;background:var(--light);border-radius:999px;padding:4px 10px}
+.short-page{max-width:68ch}
+.short-page p{margin-top:14px}
+.short-page ul.sq{margin-top:10px}
+.more{display:inline-block;margin-top:26px;font-weight:700;color:var(--deep)}
+.more.soon{color:var(--grey);font-weight:400;font-style:italic}
+@media (max-width:860px){.probs,.vrha,.eng{grid-template-columns:1fr}.bio{grid-template-columns:1fr;justify-items:start}.bio .ph{width:140px;height:140px}}
