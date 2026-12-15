@@ -36,7 +36,8 @@
 .more{display:inline-block;margin-top:26px;font-weight:700;color:var(--deep)}
 .more.soon{color:var(--grey);font-weight:400;font-style:italic}
 @media (max-width:1000px){.probs{grid-template-columns:1fr 1fr}}
-@media (max-width:860px){.probs,.vrha,.eng{grid-template-columns:1fr}.bio{grid-template-columns:1fr;justify-items:start}.bio .ph{width:140px;height:140px}}
+@media (max-width:860px){.probs,.probs.duo,.vrha,.eng{grid-template-columns:1fr}.bio{grid-template-columns:1fr;justify-items:start}.bio .ph{width:140px;height:140px}}
 .alt .vrha>div,.alt .bio{background:var(--white)}
 section:not(.alt) .eng>div{background:var(--light)}
-.probs>div:nth-child(7){grid-column:1/-1;border-top-color:var(--dark)}
+.probs.duo{grid-template-columns:1fr 1fr;margin-top:14px}
+.probs.duo>div{border-top-color:var(--dark)}
