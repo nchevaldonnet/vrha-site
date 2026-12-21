@@ -1,6 +1,4 @@
-/* Styles propres au brouillon : n'affectent pas le site officiel */
-.draft-bar{background:#FEF3C7;color:#92400E;font-size:14px;text-align:center;padding:6px 12px;font-weight:700}
-.draft-bar a{color:#92400E}
+/* Styles des pages de la refonte (accueil, parcours, engagement) */
 .hero.short .hero-top .wrap{padding-top:72px;padding-bottom:72px}
 .probs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
 .probs>div{display:flex;flex-direction:column;background:var(--white);border-radius:var(--r);padding:22px 24px;border-top:5px solid var(--orange)}
